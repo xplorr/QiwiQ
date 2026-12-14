@@ -1,7 +1,7 @@
 QiwiQ - Software-Defined Shortwave Radio for Android
 ----------------------------------------------------
 
-Copyright © 2026 by Johan Van Barel (XPloRR xplorr@live.com) (https://bit.ly/3I49LfD)
+Copyright © 2026 by XPloRR (xplorr@live.com) (https://bit.ly/3I49LfD)
 
 Introduction
 ------------
