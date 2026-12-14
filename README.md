@@ -63,15 +63,25 @@ Version History
 ---------------
 
 Version 1.00 (10/08/2025) concept alfa version
+
 Version 1.04 (15/08/2025) beta version
+
 Version 1.38 (01/09/2025) first release
+
 Version 1.39 (08/09/2025) new audioprocessor, drm/iq support, bug-fixes and ui-improvements
+
 Version 1.41 (14/09/2025) CW(Morse) decoder, standardized signal S-meter, backup favorites, SAM + NBFM modulation, prevent screen sleeping, bug-fixes and ui-improvements 
+
 Version 1.42 (17/09/2025) Cycle through memory entries using <> when waterfall is off, option to show memories on display, bug-fixes and ui-improvements
+
 Version 1.43 (18/09/2025) Scan function: auto-cycling through the frequency memory list in the current modulation mode (scanInterval adjustable in settings)
+
 Version 1.44 (21/09/2025) FFT Spectrum Display with adjustable smoothing, Squelch implementation for NBFM, Waterfall color improvements, bug-fixes and ui-improvements
+
 Version 1.45 (24/09/2025) Auto-Station detection when clicking SET button using the AOKI Shortwave Frequency Database, bug-fixes and ui-improvements
+
 Version 2.02 (04/10/2025) New interface with Waterfall and FFT, Band buttons drop-down, Seek and Step buttons
+
 Version 2.05 (30/07/2026) FFT Auto maxdBm, FFT Auto Noise-Floor mode, dBm grid-lines and labels, S-Meter fix, REC feature, bug-fixes and ui-improvements
 
 Download and Installation
