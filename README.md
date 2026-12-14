@@ -14,7 +14,7 @@ KiwiSDR is an open-source, and web-accessible implementation of the SDR technolo
 
 QiwiQ uses the kiwi SDR protocol to access a hardware dongle on local or remote servers and process the data locally. It turns your Android device into a powerfull shortwave receiver supporting AM, AMN, SSB (LSB, USB), CW, SAM, NBFM, DRM in the frequency range from 0 to 30000/32000 kHz.
 
-![Application screenshot](images/screenshot-s.jpg)
+![Application screenshot](images/screenshot1-s.jpg)![Application screenshot](images/screenshot2-s.jpg)![Application screenshot](images/screenshot3-s.jpg)
 
 Features
 --------
